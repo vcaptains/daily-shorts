@@ -21,7 +21,7 @@ Owner feedback 2026-11-13: the Shorts look too plain and calm to compete. Every 
 7. RETENTION: counters, survival and loops hold 75-120%; most recent Shorts sit at 61-68% (Moon 62, turkey 63, -40° 68, Tut 51). Cutting to 27 s with faster cuts (Venus) did not lift views by itself. Below ~70% = hook/pacing losing people. (medium)
 8. Length 27-45 s is fine (GTA held 76% at 45 s). Judge at 24 h+, never at 1 h. (medium)
 Week of 2026-11-22: 7 Shorts, channel 13,636 views (~+7.7k), 19 subs (+12). Best: water (2,718). Worst: Voyager (475). Long video #2 posted. Slot A done (~1,252 @24 h).
-Week of 2026-11-29: 7 Shorts, channel 25,740 views (+12.1k, up from +7.7k), 28 subs (+9, 0 lost). Best: Moon 2x Closer (1,651 views, 34 likes, +6 subs). Worst: Tut curse (421). Interactive Shorts won comments (breath 11). Shares still 0. Slot B done (~1,086 @24 h, below slot A); slot C waits for the owner to move the schedules. Long video #3 built from all 7 Shorts.
+Week of 2026-11-29: 7 Shorts, channel 25,740 views (+12.1k, up from +7.7k), 28 subs (+9, 0 lost). Best: Moon 2x Closer (1,651 views, 34 likes, +6 subs). Worst: Tut curse (421). Interactive Shorts won comments (breath 11). Shares still 0. Slot B done (~1,086 @24 h, below slot A); slot C waits for the owner to move the schedules. Long video #3 posted (9tUHej_8QCw, 7 Shorts, 3:53).
 ## Improvement log (daily)
 | date | weakest metric found | fix applied today | result of yesterday's fix |
 |---|---|---|---|
